@@ -32,6 +32,21 @@
       "std_num_episodes": 0.0
     },
     {
+      "agent_name": "geometric-planner",
+      "model_id": "cyanseek-blocks",
+      "website_url": "https://github.com/cyanseek/builderbench-leaderboard/tree/dbbb347480732dfd8c6fb29588a5f0106ff06761/replay",
+      "date": "2026-12-15",
+      "num_seeds": 1,
+      "level_id": "cube-8-task-3",
+      "mean_final_success_rate": 1.0,
+      "mean_final_progress": 1.0,
+      "std_final_success_rate": 0.0,
+      "std_final_progress": 0.0,
+      "mean_num_episodes": 1.0,
+      "std_num_episodes": 0.0,
+      "num_trials": 100
+    },
+    {
       "agent_name": "cot",
       "model_id": "gpt-5.2-2025-12-11",
       "website_url": "https://openai.com/index/introducing-gpt-5-2/",
